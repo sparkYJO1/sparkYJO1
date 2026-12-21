@@ -11,8 +11,8 @@ I build with Claude Code every day, and I'm turning our team's whole workflow in
 **Side projects** (the code is private, some apps are live)
 
 - **[matchin](https://matchin.coriworks.com)**: dating web app that ranks people by a compatibility score and says in plain words why they might get on. Quiz and birthday traits live in Neo4j and are scored in Cypher. NestJS API and Next.js web in one monorepo.
-- **politician validator** (demo on request): voter-facing app that sets each politician's promises against their bills and votes, with a source on every claim.
-- **naartjie** (demo on request): hyperlocal marketplace for South African neighbourhoods. PostGIS ranks listings by suburb and distance, and a listing goes live only after phone verification.
+- **[politician validator](https://politician-validator.vercel.app)**: voter-facing app that sets each politician's promises against their bills and votes, with a source on every claim.
+- **[naartjie](https://naartjie.coriworks.com)**: hyperlocal marketplace for South African neighbourhoods. PostGIS ranks listings by suburb and distance, and a listing goes live only after phone verification.
 - **med-kg** (demo on request): agentic healthcare platform for clinic workflows, from booking to billing, on synthetic data. One PostgreSQL database with pgvector holds both the operational data and the medical knowledge graph.
 
 ---
