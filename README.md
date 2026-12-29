@@ -1,6 +1,6 @@
 ### John Yoon
 
-Backend engineer and tech lead in Seoul. I build TypeScript services on Node.js and NestJS and lead the infrastructure work behind them (Kubernetes, AWS, Terraform), on a five-person engineering team. I led a B2B platform for a national health screening provider from zero to production.
+Backend engineer and tech lead in Seoul. I build TypeScript services on Node.js and NestJS and lead the infrastructure work behind them (Kubernetes, AWS, Terraform), on a five-person engineering team. I led a B2B platform for a national health screening provider from 0 to 1, now in production.
 
 I build with Claude Code every day. I also built an AI agent platform that handles documents, meeting notes and scheduling, and I maintain the Claude Code plugin that connects it to our team's workflow.
 
